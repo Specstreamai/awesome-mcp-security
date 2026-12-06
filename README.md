@@ -247,6 +247,7 @@ See also: [Tools: Security Considerations](https://modelcontextprotocol.io/speci
 - [urldna/mcp](https://github.com/urldna/mcp) - urlDNA MCP server for phishing detection and URL analysis through advanced contextual scanning.
 - [Google Security Operations and Threat Intelligence MCP Server - Access Google's security products and services](https://github.com/google/mcp-security)
 - [AWS Security MCP - Access AWS security tools by groovyBugify](https://github.com/groovyBugify/aws-security-mcp)
+- [SpecStream](https://specstream.ai): Hosted MCP server with 173 live web search, extraction, and public registry verification tools.
 
 ## 💻 Other Useful Resources
 
